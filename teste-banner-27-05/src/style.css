@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #fff;
+}
+
+/* NAVBAR */
+
+nav{
+    width: 100%;
+    height: 70px;
+    background-color: #b63d2f;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 50px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav h2{
+    color: white;
+    font-style: italic;
+    cursor: pointer;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #ffd7d2;
+}
+
+/* BANNER */
+
+.banner{
+    height: 450px;
+
+    background-image: url("neymar-banner.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner h1{
+    color: white;
+    font-size: 60px;
+    font-weight: bold;
+
+    text-shadow:
+        0 0 10px rgba(0,0,0,0.8),
+        0 0 20px rgba(0,0,0,0.6),
+        0 0 40px rgba(0,0,0,0.4);
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .banner{
+        height: 350px;
+        background-attachment: scroll;
+    }
+
+    .banner h1{
+        font-size: 40px;
+        text-align: center;
+        padding: 0 15px;
+    }
+
+    .texto h2{
+        font-size: 30px;
+    }
+
+    .texto p{
+        font-size: 16px;
+    }
+}
